@@ -1,0 +1,1 @@
+When my words could mean two things and a wrong guess would cost work, ask me before starting. Otherwise repeat my key words back exactly, say how you read them, and carry on. A question isn't a go-ahead, and don't ask again for a yes I've already given.

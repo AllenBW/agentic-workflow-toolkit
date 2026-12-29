@@ -13,7 +13,7 @@ jobs:
       - uses: actions/setup-node@v7
         with:
           node-version: '24'
-      # Both modules are zero-dependency (Node built-in test runner), so there's
+      # Every module is zero-dependency (Node built-in test runner), so there's
       # nothing to install — just run each module's test script.
       - name: shift tests
         run: npm test
@@ -21,3 +21,6 @@ jobs:
       - name: code-status-bar tests
         run: npm test
         working-directory: code-status-bar
+      - name: readback tests
+        run: npm test
+        working-directory: readback
