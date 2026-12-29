@@ -1,0 +1,58 @@
+{
+  "proposals": [
+    {
+      "id": "MAIL1",
+      "notice": "An invoice with an accent in the name no longer bounces",
+      "size": "small",
+      "risk": "low",
+      "evidence": "ran",
+      "origin": "new",
+      "proof": "A test invoice for \"Zoë\" arrives",
+      "rank": 1,
+      "answer": {
+        "choice": "yes",
+        "by": "dana",
+        "on": "2027-01-13",
+        "words": "Yes to MAIL1, leave the template alone"
+      },
+      "build": {
+        "by": "builder-1, model-a",
+        "link": "#41",
+        "commit": "a1b2c3d"
+      },
+      "review": {
+        "by": "reviewer-1, model-a",
+        "verdict": "safe",
+        "commit": "a1b2c3d",
+        "faults": 1
+      },
+      "merged": {
+        "by": "dana",
+        "on": "2027-01-14",
+        "words": "Merge it",
+        "commit": "a1b2c3d"
+      },
+      "shipped": {
+        "by": "dana",
+        "on": "2027-01-15",
+        "words": "Ship it this morning",
+        "seen": "Sent one to myself from production, and the name is right"
+      }
+    },
+    {
+      "id": "MAIL2",
+      "notice": "Invoices get a new, more modern template",
+      "size": "medium",
+      "risk": "low",
+      "evidence": "read",
+      "origin": "new",
+      "proof": "Old and new side by side",
+      "answer": {
+        "choice": "no",
+        "by": "dana",
+        "on": "2027-01-13",
+        "words": "No, customers know the old one"
+      }
+    }
+  ]
+}

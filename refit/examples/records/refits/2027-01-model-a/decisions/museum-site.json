@@ -1,0 +1,19 @@
+{
+  "proposals": [
+    {
+      "id": "SITE1",
+      "notice": "Searching for a painter's surname finds their paintings",
+      "size": "small",
+      "risk": "low",
+      "evidence": "ran",
+      "origin": "known",
+      "proof": "Search for three surnames",
+      "answer": {
+        "choice": "later",
+        "by": "sam",
+        "on": "2027-01-14",
+        "words": "After the spring show"
+      }
+    }
+  ]
+}

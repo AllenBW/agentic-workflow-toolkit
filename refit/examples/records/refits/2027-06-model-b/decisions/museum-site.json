@@ -1,0 +1,24 @@
+{
+  "proposals": [
+    {
+      "id": "SITE2",
+      "notice": "The floor plan can be used with a keyboard",
+      "size": "small",
+      "risk": "low",
+      "evidence": "read",
+      "origin": "new",
+      "proof": "Walk every room without a mouse",
+      "rank": 3
+    },
+    {
+      "id": "SITE3",
+      "notice": "Every painting has a caption",
+      "size": "small",
+      "risk": "none",
+      "evidence": "ran",
+      "origin": "new",
+      "proof": "Open every painting",
+      "needsOwner": "The missing captions for room four"
+    }
+  ]
+}

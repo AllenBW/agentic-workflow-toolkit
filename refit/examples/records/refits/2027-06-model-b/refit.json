@@ -1,0 +1,26 @@
+{
+  "model": "model-b",
+  "started": "2027-06-07",
+  "status": "open",
+  "budget": "one worker per project",
+  "spent": "",
+  "projects": [
+    {
+      "project": "invoice-mailer",
+      "owner": "dana"
+    },
+    {
+      "project": "museum-site",
+      "owner": "sam"
+    },
+    {
+      "project": "old-newsletter",
+      "owner": "",
+      "skip": "nobody answers for it"
+    },
+    {
+      "project": "queue-worker",
+      "owner": "dana"
+    }
+  ]
+}

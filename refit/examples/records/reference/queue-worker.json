@@ -1,0 +1,69 @@
+{
+  "commit": "4f1c2ab",
+  "brief": "reference.md at 9d0e7aa",
+  "runs": [
+    {
+      "run": "a1",
+      "model": "model-a"
+    },
+    {
+      "run": "a2",
+      "model": "model-a"
+    },
+    {
+      "run": "a3",
+      "model": "model-a"
+    },
+    {
+      "run": "b1",
+      "model": "model-b"
+    },
+    {
+      "run": "b2",
+      "model": "model-b"
+    },
+    {
+      "run": "b3",
+      "model": "model-b"
+    }
+  ],
+  "findings": [
+    {
+      "what": "A job that fails twice is lost",
+      "real": true,
+      "by": [
+        "a1",
+        "a2",
+        "a3",
+        "b1",
+        "b2",
+        "b3"
+      ]
+    },
+    {
+      "what": "Shutdown drops the job in progress",
+      "real": true,
+      "by": [
+        "a2",
+        "b1",
+        "b2"
+      ]
+    },
+    {
+      "what": "Two workers can take the same job",
+      "real": true,
+      "by": [
+        "b1",
+        "b3"
+      ]
+    },
+    {
+      "what": "The queue has no size limit",
+      "real": false,
+      "by": [
+        "a1",
+        "b2"
+      ]
+    }
+  ]
+}
