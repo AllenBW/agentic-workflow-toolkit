@@ -18,6 +18,9 @@ jobs:
       - name: shift tests
         run: npm test
         working-directory: shift
+      - name: refit tests
+        run: npm test
+        working-directory: refit
       - name: code-status-bar tests
         run: npm test
         working-directory: code-status-bar

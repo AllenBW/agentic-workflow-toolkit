@@ -1,0 +1,30 @@
+[
+  {
+    "project": "invoice-mailer",
+    "where": "git@example.com:shop/invoice-mailer",
+    "owner": "dana",
+    "skip": "",
+    "notes": ""
+  },
+  {
+    "project": "museum-site",
+    "where": "git@example.com:museum/site",
+    "owner": "sam",
+    "skip": "",
+    "notes": "Sam is away in July"
+  },
+  {
+    "project": "old-newsletter",
+    "where": "git@example.com:shop/newsletter",
+    "owner": "",
+    "skip": "nobody answers for it",
+    "notes": ""
+  },
+  {
+    "project": "queue-worker",
+    "where": "git@example.com:shop/queue-worker",
+    "owner": "dana",
+    "skip": "",
+    "notes": ""
+  }
+]

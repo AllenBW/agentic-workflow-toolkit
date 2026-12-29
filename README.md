@@ -19,6 +19,7 @@ Transparency isn't a feature bolted on the side; for agentic coding it's the who
 | Module | What it is | Targets |
 |---|---|---|
 | [**code-status-bar**](./code-status-bar) | A status line that shows usage limits, cost, context health, and git/worktree state at a glance | Claude Code (via [ccstatusline](https://github.com/sirmalloc/ccstatusline)) |
+| [**refit**](./refit) | Takes the projects you already have back through each new model: survey every one, pick from one ranked list, build and review the picks, and keep records the next refit starts from | Claude Code (a skill, plus a small records tool) |
 | [**shift**](./shift) | An autonomous work-queue runner: pre-load bins of work, leave, and it keeps the agent grinding through them — past natural stop points and across rate-limit resets — leaving every decision logged and every change a reviewable commit | Claude Code (Stop hook + headless `-p`) |
 | [**readback**](./readback) | Shows how the agent read you before it acts: it asks when a wrong guess would cost work, repeats your key words back otherwise, sends back subagent briefs that quote nothing you said, and audits past sessions for the misreadings you let go | Claude Code (`UserPromptSubmit` + `PreToolUse` hooks, and a skill) |
 
