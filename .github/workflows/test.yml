@@ -24,3 +24,6 @@ jobs:
       - name: code-status-bar tests
         run: npm test
         working-directory: code-status-bar
+      - name: readback tests
+        run: npm test
+        working-directory: readback
