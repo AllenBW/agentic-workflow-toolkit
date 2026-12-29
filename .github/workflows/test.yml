@@ -13,11 +13,14 @@ jobs:
       - uses: actions/setup-node@v7
         with:
           node-version: '24'
-      # Both modules are zero-dependency (Node built-in test runner), so there's
+      # Every module is zero-dependency (Node built-in test runner), so there's
       # nothing to install — just run each module's test script.
       - name: shift tests
         run: npm test
         working-directory: shift
+      - name: refit tests
+        run: npm test
+        working-directory: refit
       - name: code-status-bar tests
         run: npm test
         working-directory: code-status-bar

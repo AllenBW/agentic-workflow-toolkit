@@ -1,0 +1,26 @@
+{
+  "proposals": [
+    {
+      "id": "MAIL3",
+      "notice": "A restart never sends the same invoice twice",
+      "size": "medium",
+      "risk": "medium",
+      "evidence": "ran",
+      "origin": "new",
+      "proof": "Restart it halfway through a batch",
+      "rank": 1
+    },
+    {
+      "id": "MAIL4",
+      "notice": "Invoices get a template that screen readers can follow",
+      "size": "small",
+      "risk": "low",
+      "evidence": "ran",
+      "origin": "again",
+      "earlier": "2027-01-model-a/MAIL2",
+      "changed": "Two customers asked for it, and it looks the same",
+      "proof": "Read one aloud with a screen reader",
+      "rank": 2
+    }
+  ]
+}
